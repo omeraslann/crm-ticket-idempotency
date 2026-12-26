@@ -1,0 +1,16 @@
+.env*
+*.pem
+*.key
+*.pfx
+*.db*
+*.sqlite*
+*.log
+node_modules/
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+linkedin.md
+durum.md
+test.txt
